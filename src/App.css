@@ -1,0 +1,85 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f1ec;
+  font-family: 'Georgia', serif;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 400;
+  color: #1a1816;
+  letter-spacing: -0.5px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e0dbd2;
+  border-radius: 20px;
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+}
+
+.count {
+  font-size: 5rem;
+  font-weight: 300;
+  color: #1a1816;
+  min-width: 120px;
+  text-align: center;
+  transition: color 0.2s ease;
+}
+.count.positive { color: #2d6a4f; }
+.count.negative { color: #c0392b; }
+
+.buttons {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.btn {
+  border: none;
+  border-radius: 50%;
+  width: 52px;
+  height: 52px;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.2s ease;
+}
+.btn:active { transform: scale(0.92); }
+
+.btn.increment { background: #2d6a4f; color: #fff; }
+.btn.increment:hover { background: #235c42; }
+
+.btn.decrement { background: #c0392b; color: #fff; }
+.btn.decrement:hover { background: #a93226; }
+
+.btn.reset {
+  background: #f0ede8;
+  color: #666;
+  font-size: 0.75rem;
+  font-family: inherit;
+  letter-spacing: 0.04em;
+}
+.btn.reset:hover { background: #e0dbd2; }
+
+.hint {
+  font-size: 0.8rem;
+  color: #9b9690;
+  letter-spacing: 0.03em;
+}
